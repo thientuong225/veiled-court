@@ -31,7 +31,7 @@ I wrote the requirements, directed AI coding agents and tested each build. The a
 | --- | --- |
 | ![Character selection with portraits, stats, a special ability and a starting item](docs/characters.png) | ![The aviary, the throne room, the royal bath and a secret staircase to the basement](docs/board-ground-floor.jpg) |
 
-These come from real games. Player names and avatars are covered.
+These come from real games. The names and avatars of other players are covered.
 
 ## Built with
 
@@ -40,7 +40,7 @@ These come from real games. Player names and avatars are covered.
 | Web client | TypeScript, React, Vite, Three.js for the 3D board |
 | Game server | Node.js, Fastify, Socket.IO, PostgreSQL with Drizzle |
 | Rules engine | TypeScript, Zod, Vitest |
-| Discord | OAuth2 sign-in and a discord.js bot that opens and closes game rooms |
+| Discord | OAuth2 sign-in and a discord.js bot that opens game rooms and helps run [Blood on the Clocktower](https://github.com/thientuong225/botc-bot) sessions |
 | Hosting | Ubuntu, nginx, PM2 |
 
 ## How it works
